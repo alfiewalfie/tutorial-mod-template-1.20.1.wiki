@@ -24,11 +24,11 @@ Step into a world of vibrant red gemstones with the Ruby Renaissance mod, a comp
    - **Ruby Slabs and Stairs:** Add a touch of elegance to your builds with Ruby Slabs and Stairs, perfect for creating stunning architectural features.
 
 5. **Custom Crops:**
-   - **tomato crops ** Cultivate tomato crop, a new type of crop that produces tomatos. These berries can be used to gain special effects like luck and many more.
+   - **tomato crops:** Cultivate tomato crop, a new type of crop that produces tomatos. These berries can be used to gain special effects like luck and many more.
 
 6. **Unique Features:**
    - **Ruby Enchantments:** Apply exclusive enchantments to your Ruby Tools and Armor. These enchantments offer unique benefits and effects, adding a new layer of strategy to your gameplay.
-  ## this is coming please wait for ##  - **Ruby Villagers:** Encounter Ruby Villagers in the world, who offer special trades and quests related to rubies. Complete their challenges to earn rare items and rewards.
+  ## this is coming please wait for - **Ruby Villagers:** Encounter Ruby Villagers in the world, who offer special trades and quests related to rubies. Complete their challenges to earn rare items and rewards.
 
 **Installation and Compatibility:**
 
